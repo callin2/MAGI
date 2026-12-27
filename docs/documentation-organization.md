@@ -3,13 +3,19 @@ id: magi.documentation-organization
 type: change-record
 status: recorded
 owner: MAGI
-reviewed: 2026-10-24
+reviewed: 2026-12-27
 issue: https://github.com/callin2/MAGI/issues/26
 ---
 
 # 문서 정리 기록
 
 [문서 목차](README.md) · [이슈 #26](https://github.com/callin2/MAGI/issues/26)
+
+## 실행 안내 확인 — 2026-12-27
+
+[PR #27](https://github.com/callin2/MAGI/pull/27)은 2026-10-24에 dev로 병합됐다. 이번 조회에서 원격 dev와 기본 브랜치 main은 모두 `73f05f3ae49643d1259ee780a9b2af61c6b02aa6`이었다. [실행 안내](verification.md)에 두 브랜치 확인 방법과 보관 자료를 바꿀 수 있는 명령의 동작을 반영했다. 아래의 병합 전 기록과 Windows 검증은 당시 관측으로 보존한다.
+
+Mac의 임시 폴더에서 Tracker `describe`가 상태 파일 없이도 `tool-events.jsonl`을 생성하는 것을 확인했다. Python 3.8.8에서 소스 시험 32개·7개·5개와 완료 상태 가져오기 검사 13개, 두 파일럿의 `--check`가 통과했다. `experiments/`와 `scripts/`의 추적 파일 2,005개는 기준 커밋과 바이트가 일치했다. 결과 재작성 명령과 모델 호출은 실행하지 않았다. 새 Windows 검증과 연구 효과 재평가는 이번 범위에 포함하지 않았다.
 
 ## 상태 안내 중복 정리 — 2026-10-24
 
